@@ -1,0 +1,96 @@
+# The patient, as each of the four fictional providers holds it (one record per provider).
+# Read by reconcile/reconcile.py with Concilium 0.2.0a1 (EntityType.from_toml). Synthetic data.
+
+[entity]
+name = "patient"
+
+[fields]
+record_id = "record_id"      # the provider's own patient id
+source = "source"            # the provider's slug
+observed_at = "observed_at"  # when the provider exported its records
+
+# The business key: the social security number (a never-issued 9xx number in this synthetic
+# record). One provider does not hold it; its record is matched on name and birth date instead.
+[key]
+fields = ["ssn"]
+
+[normalisers]
+ident = ["id"]                                           # digits and letters only
+person = ["person_name"]                                 # "FAMILY, GIVEN" = "Given Family"
+day = ["date:mdy"]
+phone = ["phone"]                                        # digits only
+street = ["casefold", "punctuation", "vocab:street-words"]   # "St." = "ST" = "Street"
+state = ["casefold", "punctuation", "vocab:us-states"]       # "Massachusetts" = "MA"
+
+[normalise]
+vocab = ["../vocab/street-words.ttl", "../vocab/us-states.ttl"]
+
+[normalise.fields]
+ssn = "ident"
+name = "person"
+birth_date = "day"
+phone = "phone"
+address_line = "street"
+state = "state"
+
+# Match rules, in priority order.
+[[match_rules]]
+name = "exact-key"
+kind = "exact"
+fields = ["ssn"]
+
+[[match_rules]]
+name = "normalised-key"
+kind = "normalised"
+fields = ["ssn"]
+
+[[match_rules]]
+name = "name-birth-date"
+kind = "normalised"
+fields = ["name", "birth_date"]
+when_key_missing = true      # only when one of the two records has no social security number
+
+# Possible duplicates for a person: never merged by this rule.
+[[candidate_rules]]
+name = "same-birth-date-and-postal-code"
+kind = "normalised"
+fields = ["birth_date", "postal_code"]
+
+[sources]
+# The order when one source has to be preferred, and the weight of each source's vote when
+# the most sources decide. A configuration choice for this demo about fictional providers.
+precedence = ["cedar-row", "harbourview", "lakeside-lab", "birchwood"]
+trust = { "cedar-row" = 3, "harbourview" = 3, "lakeside-lab" = 2, "birchwood" = 1 }
+
+# Identity details: the trust-weighted majority of the providers decides.
+[attributes.name]
+survivorship = ["most_sources"]
+
+[attributes.birth_date]
+survivorship = ["most_sources"]
+datatype = "date"
+
+[attributes.gender]
+survivorship = ["most_sources"]
+
+[attributes.marital_status]
+survivorship = ["most_sources"]
+
+# Contact details: no rule chooses between providers that disagree; the person decides.
+[attributes.address_line]
+survivorship = []
+
+[attributes.city]
+survivorship = []
+
+[attributes.state]
+survivorship = []
+
+[attributes.postal_code]
+survivorship = []
+
+[attributes.phone]
+survivorship = []
+
+[[views]]
+name = "current"

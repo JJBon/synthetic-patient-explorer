@@ -1,0 +1,65 @@
+# A result (FHIR Observation), as the providers hold it. A laboratory result can be held by
+# the laboratory and by the hospital. Read by reconcile/reconcile.py with Concilium 0.2.0a1.
+# Synthetic data.
+
+[entity]
+name = "result"
+
+[fields]
+record_id = "record_id"      # the provider's own result id
+source = "source"
+observed_at = "observed_at"
+
+# A result is its code (LOINC), its time and its reported value, as the provider wrote them.
+# The value is part of the key because the source has a few results with one code at one
+# time and different values; copies are never changed, so they carry the same value.
+[key]
+fields = ["code", "effective", "value"]
+
+[[match_rules]]
+name = "exact-key"
+kind = "exact"
+fields = ["code", "effective", "value"]
+
+[sources]
+precedence = ["lakeside-lab", "harbourview", "cedar-row", "birchwood"]
+
+# The visit the result belongs to: the provider's own encounter record, or for the laboratory
+# the ordering provider's encounter record, followed to its entity.
+[references.encounter_ref]
+type = "encounter"
+by = "record_id"
+
+[references.patient_ref]
+type = "patient"
+by = "record_id"
+
+[attributes.code]
+survivorship = ["source_precedence"]
+
+[attributes.code_display]
+survivorship = ["source_precedence"]
+
+[attributes.category]
+survivorship = ["source_precedence"]
+
+[attributes.effective]
+survivorship = ["source_precedence"]
+
+[attributes.value]
+survivorship = ["source_precedence"]
+
+[attributes.value_kind]
+survivorship = ["source_precedence"]
+
+[attributes.value_display]
+survivorship = ["source_precedence"]
+
+[attributes.unit]
+survivorship = ["source_precedence"]
+
+[attributes.status]
+survivorship = ["source_precedence"]
+
+[[views]]
+name = "current"

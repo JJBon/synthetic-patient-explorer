@@ -1,0 +1,74 @@
+# A visit (FHIR Encounter), as the providers hold it. A visit can be held by two providers
+# (a copy of a hospital visit at the primary care practice, or records transferred from the
+# family practice). Read by reconcile/reconcile.py with Concilium 0.2.0a1. Synthetic data.
+
+[entity]
+name = "encounter"
+
+[fields]
+record_id = "record_id"      # the provider's own encounter id
+source = "source"
+observed_at = "observed_at"
+
+# A visit is its start time and its type (a SNOMED CT code), as the provider wrote them.
+[key]
+fields = ["start", "type_code"]
+
+[normalisers]
+day = ["date:mdy"]           # the calendar date of a time: "2014-01-05T10:22:31-05:00" = "2014-01-05"
+
+[[match_rules]]
+name = "exact-key"
+kind = "exact"
+fields = ["start", "type_code"]
+
+# The family practice wrote dates without a time: the same type on the same day is a possible
+# duplicate for a person to confirm, never merged by this rule.
+[[candidate_rules]]
+name = "same-day-and-type"
+kind = "normalised"
+fields = ["start", "type_code"]
+normalise = { start = "day" }
+
+[sources]
+# When copies differ (only in how precisely the time was written), the hospital's, then the
+# primary care practice's, then the family practice's.
+precedence = ["harbourview", "cedar-row", "birchwood"]
+
+# The patient this visit is about: the provider's own patient record, followed to its entity.
+[references.patient_ref]
+type = "patient"
+by = "record_id"
+
+[attributes.start]
+survivorship = ["source_precedence"]
+
+[attributes.end]
+survivorship = ["source_precedence"]
+
+[attributes.class]
+survivorship = ["source_precedence"]
+
+[attributes.type_code]
+survivorship = ["source_precedence"]
+
+[attributes.type_display]
+survivorship = ["source_precedence"]
+
+[attributes.reason_code]
+survivorship = ["source_precedence"]
+
+[attributes.reason_display]
+survivorship = ["source_precedence"]
+
+[attributes.status]
+survivorship = ["source_precedence"]
+
+[attributes.facility]
+survivorship = ["source_precedence"]
+
+[attributes.clinician]
+survivorship = ["source_precedence"]
+
+[[views]]
+name = "current"
