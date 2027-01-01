@@ -1,0 +1,140 @@
+{
+ "providers": [
+  {
+   "clinicians": [
+    "Dr. Hollis Fenwick",
+    "Dr. Marguerite Alderley"
+   ],
+   "exported_at": "2026-11-30T09:00:00Z",
+   "kind": "family practice (paper charts keyed into a legacy system)",
+   "name": "Birchwood Family Practice",
+   "phone": "555-555-0114",
+   "record_ids": {
+    "encounter": "BFP-V-{n:04d}",
+    "patient": "BFP-000417",
+    "result": "BFP-L-{n:04d}"
+   },
+   "records": {
+    "encounter": 41,
+    "patient": 1
+   },
+   "slug": "birchwood",
+   "state": "MA",
+   "street": "14 Orchard Bend Road",
+   "style": {
+    "address": "upper_abbrev",
+    "marital": "missing",
+    "name": "family_comma_given_upper",
+    "name_use": "maiden",
+    "phone": "paren",
+    "ssn": "digits",
+    "state": "code",
+    "time": "date_only"
+   },
+   "town": "Fernhollow",
+   "web": "https://birchwood.example.org"
+  },
+  {
+   "clinicians": [
+    "Dr. Priya Lanthorne",
+    "Dr. Emeric Soulsby"
+   ],
+   "exported_at": "2026-12-30T09:00:00Z",
+   "kind": "primary care practice",
+   "name": "Cedar Row Primary Care",
+   "phone": "555-555-0122",
+   "record_ids": {
+    "encounter": "CRPC-ENC-{n:05d}",
+    "patient": "CRPC-MRN-7730215",
+    "result": "CRPC-OBS-{n:05d}"
+   },
+   "records": {
+    "encounter": 263,
+    "patient": 1,
+    "result": 274
+   },
+   "slug": "cedar-row",
+   "state": "MA",
+   "street": "220 Cedar Row",
+   "style": {
+    "address": "spelled_out",
+    "marital": "coded",
+    "name": "structured",
+    "name_use": "official",
+    "phone": "dots",
+    "ssn": "dashes",
+    "state": "code",
+    "time": "full"
+   },
+   "town": "Quarrington",
+   "web": "https://cedar-row.example.org"
+  },
+  {
+   "clinicians": [
+    "Dr. Oriel Vantreight",
+    "Dr. Sunniva Rackham"
+   ],
+   "exported_at": "2026-12-20T09:00:00Z",
+   "kind": "hospital (emergency and inpatient)",
+   "name": "Harbourview General Hospital",
+   "phone": "555-555-0131",
+   "record_ids": {
+    "encounter": "HGH-ADM-{n:04d}",
+    "patient": "HGH-00583921",
+    "result": "HGH-RES-{n:05d}"
+   },
+   "records": {
+    "encounter": 7,
+    "patient": 1,
+    "result": 45
+   },
+   "slug": "harbourview",
+   "state": "MA",
+   "street": "1 Harbourview Drive",
+   "style": {
+    "address": "abbrev_dot",
+    "marital": "coded",
+    "name": "family_upper",
+    "name_use": "official",
+    "phone": "dashes",
+    "ssn": "dashes",
+    "state": "code",
+    "time": "full"
+   },
+   "town": "Lakemere",
+   "web": "https://harbourview.example.org"
+  },
+  {
+   "clinicians": [],
+   "exported_at": "2026-12-10T09:00:00Z",
+   "kind": "reference laboratory",
+   "name": "Lakeside Diagnostics Laboratory",
+   "phone": "555-555-0148",
+   "record_ids": {
+    "encounter": "",
+    "patient": "LDL-PT-5521",
+    "result": "LDL-ACC-{n:06d}"
+   },
+   "records": {
+    "patient": 1,
+    "result": 544
+   },
+   "slug": "lakeside-lab",
+   "state": "Massachusetts",
+   "street": "88 Tern Quay",
+   "style": {
+    "address": "lower_abbrev",
+    "marital": "missing",
+    "name": "family_comma_given",
+    "name_use": "official",
+    "phone": "digits",
+    "postal": "missing",
+    "ssn": "missing",
+    "state": "full",
+    "time": "full"
+   },
+   "town": "Lakemere",
+   "web": "https://lakeside-lab.example.org"
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+@prefix mdm: <https://w3id.org/concilium/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:synthetic-patient-explorer:patient/conflict/6668897997617e0b6db8009d7244fd70> a mdm:Conflict ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "address_line" ;
+    mdm:hasClaim <urn:synthetic-patient-explorer:patient/claim/6668897997617e0b6db8009d7244fd70%7CBFP-000417>,
+        <urn:synthetic-patient-explorer:patient/claim/6668897997617e0b6db8009d7244fd70%7CCRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/claim/6668897997617e0b6db8009d7244fd70%7CHGH-00583921>,
+        <urn:synthetic-patient-explorer:patient/claim/6668897997617e0b6db8009d7244fd70%7CLDL-PT-5521> ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> .
+
+<urn:synthetic-patient-explorer:patient/conflict/94bfe5d915312f774b5fabc6775be97f> a mdm:Conflict ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "phone" ;
+    mdm:hasClaim <urn:synthetic-patient-explorer:patient/claim/94bfe5d915312f774b5fabc6775be97f%7CBFP-000417>,
+        <urn:synthetic-patient-explorer:patient/claim/94bfe5d915312f774b5fabc6775be97f%7CCRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/claim/94bfe5d915312f774b5fabc6775be97f%7CHGH-00583921>,
+        <urn:synthetic-patient-explorer:patient/claim/94bfe5d915312f774b5fabc6775be97f%7CLDL-PT-5521> ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> .
+
+<urn:synthetic-patient-explorer:patient/match/BFP-000417%7CCRPC-MRN-7730215> a mdm:MatchDecision ;
+    mdm:aboutRecord <urn:synthetic-patient-explorer:patient/record/BFP-000417>,
+        <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215> ;
+    mdm:deciderKind mdm:byRule ;
+    mdm:sameEntity true ;
+    mdm:usedRule <urn:synthetic-patient-explorer:patient/rule/normalised-key> .
+
+<urn:synthetic-patient-explorer:patient/match/BFP-000417%7CHGH-00583921> a mdm:MatchDecision ;
+    mdm:aboutRecord <urn:synthetic-patient-explorer:patient/record/BFP-000417>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921> ;
+    mdm:deciderKind mdm:byRule ;
+    mdm:sameEntity true ;
+    mdm:usedRule <urn:synthetic-patient-explorer:patient/rule/normalised-key> .
+
+<urn:synthetic-patient-explorer:patient/match/CRPC-MRN-7730215%7CHGH-00583921> a mdm:MatchDecision ;
+    mdm:aboutRecord <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921> ;
+    mdm:deciderKind mdm:byRule ;
+    mdm:sameEntity true ;
+    mdm:usedRule <urn:synthetic-patient-explorer:patient/rule/exact-key> .
+
+<urn:synthetic-patient-explorer:patient/match/CRPC-MRN-7730215%7CLDL-PT-5521> a mdm:MatchDecision ;
+    mdm:aboutRecord <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:deciderKind mdm:byRule ;
+    mdm:sameEntity true ;
+    mdm:usedRule <urn:synthetic-patient-explorer:patient/rule/name-birth-date> .
+
+<urn:synthetic-patient-explorer:patient/match/HGH-00583921%7CLDL-PT-5521> a mdm:MatchDecision ;
+    mdm:aboutRecord <urn:synthetic-patient-explorer:patient/record/HGH-00583921>,
+        <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:deciderKind mdm:byRule ;
+    mdm:sameEntity true ;
+    mdm:usedRule <urn:synthetic-patient-explorer:patient/rule/name-birth-date> .
+
+<urn:synthetic-patient-explorer:patient/rule/cannot-link> a mdm:Rule ;
+    skos:prefLabel "cannot-link" .
+
+<urn:synthetic-patient-explorer:patient/rule/confirmed_beats_proposed> a mdm:SurvivorshipRule ;
+    skos:prefLabel "confirmed_beats_proposed" .
+
+<urn:synthetic-patient-explorer:patient/rule/correction> a mdm:Rule ;
+    skos:prefLabel "correction" .
+
+<urn:synthetic-patient-explorer:patient/rule/correction_supersedes> a mdm:SurvivorshipRule ;
+    skos:prefLabel "correction_supersedes" .
+
+<urn:synthetic-patient-explorer:patient/rule/key-guard> a mdm:Rule ;
+    skos:prefLabel "key-guard" .
+
+<urn:synthetic-patient-explorer:patient/rule/keyless-bridge> a mdm:Rule ;
+    skos:prefLabel "keyless-bridge" .
+
+<urn:synthetic-patient-explorer:patient/rule/lookalike-guard> a mdm:Rule ;
+    skos:prefLabel "lookalike-guard" .
+
+<urn:synthetic-patient-explorer:patient/rule/most_recent> a mdm:SurvivorshipRule ;
+    skos:prefLabel "most_recent" .
+
+<urn:synthetic-patient-explorer:patient/rule/ranked_sources> a mdm:SurvivorshipRule ;
+    skos:prefLabel "ranked_sources" .
+
+<urn:synthetic-patient-explorer:patient/rule/same-birth-date-and-postal-code> a mdm:MatchRule ;
+    skos:prefLabel "same-birth-date-and-postal-code" .
+
+<urn:synthetic-patient-explorer:patient/rule/source_precedence> a mdm:SurvivorshipRule ;
+    skos:prefLabel "source_precedence" .
+
+<urn:synthetic-patient-explorer:patient/value/current%7Cent-16a1d19286cdfd2a%7Cbirth_date> a mdm:ViewValue ;
+    rdf:value "1933-06-16" ;
+    prov:generatedAtTime "2026-12-30T09:00:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/BFP-000417>,
+        <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921>,
+        <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "birth_date" ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> ;
+    mdm:selectedBy <urn:synthetic-patient-explorer:patient/rule/agreement> ;
+    mdm:typedValue "1933-06-16"^^xsd:date .
+
+<urn:synthetic-patient-explorer:patient/value/current%7Cent-16a1d19286cdfd2a%7Ccity> a mdm:ViewValue ;
+    rdf:value "Saugus" ;
+    prov:generatedAtTime "2026-12-30T09:00:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/BFP-000417>,
+        <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921>,
+        <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "city" ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> ;
+    mdm:selectedBy <urn:synthetic-patient-explorer:patient/rule/agreement> .
+
+<urn:synthetic-patient-explorer:patient/value/current%7Cent-16a1d19286cdfd2a%7Cgender> a mdm:ViewValue ;
+    rdf:value "female" ;
+    prov:generatedAtTime "2026-12-30T09:00:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/BFP-000417>,
+        <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921>,
+        <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "gender" ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> ;
+    mdm:selectedBy <urn:synthetic-patient-explorer:patient/rule/agreement> .
+
+<urn:synthetic-patient-explorer:patient/value/current%7Cent-16a1d19286cdfd2a%7Cmarital_status> a mdm:ViewValue ;
+    rdf:value "M" ;
+    prov:generatedAtTime "2026-12-30T09:00:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921> ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "marital_status" ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> ;
+    mdm:selectedBy <urn:synthetic-patient-explorer:patient/rule/agreement> .
+
+<urn:synthetic-patient-explorer:patient/value/current%7Cent-16a1d19286cdfd2a%7Cname> a mdm:ViewValue ;
+    rdf:value "Princess Schmeler" ;
+    prov:generatedAtTime "2026-12-30T09:00:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921>,
+        <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "name" ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> ;
+    mdm:selectedBy <urn:synthetic-patient-explorer:patient/rule/most_sources> .
+
+<urn:synthetic-patient-explorer:patient/value/current%7Cent-16a1d19286cdfd2a%7Cpostal_code> a mdm:ViewValue ;
+    rdf:value "01906" ;
+    prov:generatedAtTime "2026-12-30T09:00:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/BFP-000417>,
+        <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921> ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "postal_code" ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> ;
+    mdm:selectedBy <urn:synthetic-patient-explorer:patient/rule/agreement> .
+
+<urn:synthetic-patient-explorer:patient/value/current%7Cent-16a1d19286cdfd2a%7Cstate> a mdm:ViewValue ;
+    rdf:value "MA" ;
+    prov:generatedAtTime "2026-12-30T09:00:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/BFP-000417>,
+        <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215>,
+        <urn:synthetic-patient-explorer:patient/record/HGH-00583921>,
+        <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:aboutEntity <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> ;
+    mdm:attribute "state" ;
+    mdm:inView <urn:synthetic-patient-explorer:patient/view/current> ;
+    mdm:selectedBy <urn:synthetic-patient-explorer:patient/rule/agreement> .
+
+<urn:synthetic-patient-explorer:patient/claim/6668897997617e0b6db8009d7244fd70%7CBFP-000417> a mdm:Claim ;
+    rdf:value "529 SCHMITT QY" ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/BFP-000417> ;
+    mdm:attribute "address_line" .
+
+<urn:synthetic-patient-explorer:patient/claim/6668897997617e0b6db8009d7244fd70%7CCRPC-MRN-7730215> a mdm:Claim ;
+    rdf:value "529 Schmitt Quay" ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215> ;
+    mdm:attribute "address_line" .
+
+<urn:synthetic-patient-explorer:patient/claim/6668897997617e0b6db8009d7244fd70%7CHGH-00583921> a mdm:Claim ;
+    rdf:value "27 Quillfeather Ln." ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/HGH-00583921> ;
+    mdm:attribute "address_line" .
+
+<urn:synthetic-patient-explorer:patient/claim/6668897997617e0b6db8009d7244fd70%7CLDL-PT-5521> a mdm:Claim ;
+    rdf:value "27 quillfeather ln" ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:attribute "address_line" .
+
+<urn:synthetic-patient-explorer:patient/claim/94bfe5d915312f774b5fabc6775be97f%7CBFP-000417> a mdm:Claim ;
+    rdf:value "(555) 659-6079" ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/BFP-000417> ;
+    mdm:attribute "phone" .
+
+<urn:synthetic-patient-explorer:patient/claim/94bfe5d915312f774b5fabc6775be97f%7CCRPC-MRN-7730215> a mdm:Claim ;
+    rdf:value "555.555.0163" ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215> ;
+    mdm:attribute "phone" .
+
+<urn:synthetic-patient-explorer:patient/claim/94bfe5d915312f774b5fabc6775be97f%7CHGH-00583921> a mdm:Claim ;
+    rdf:value "555-659-6079" ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/HGH-00583921> ;
+    mdm:attribute "phone" .
+
+<urn:synthetic-patient-explorer:patient/claim/94bfe5d915312f774b5fabc6775be97f%7CLDL-PT-5521> a mdm:Claim ;
+    rdf:value "5556596079" ;
+    prov:wasDerivedFrom <urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> ;
+    mdm:attribute "phone" .
+
+<urn:synthetic-patient-explorer:patient/rule/exact-key> a mdm:MatchRule ;
+    skos:prefLabel "exact-key" .
+
+<urn:synthetic-patient-explorer:patient/rule/most_sources> a mdm:SurvivorshipRule ;
+    skos:prefLabel "most_sources" .
+
+<urn:synthetic-patient-explorer:patient/source/birchwood> a mdm:Source ;
+    skos:prefLabel "birchwood" .
+
+<urn:synthetic-patient-explorer:patient/source/cedar-row> a mdm:Source ;
+    skos:prefLabel "cedar-row" .
+
+<urn:synthetic-patient-explorer:patient/source/harbourview> a mdm:Source ;
+    skos:prefLabel "harbourview" .
+
+<urn:synthetic-patient-explorer:patient/source/lakeside-lab> a mdm:Source ;
+    skos:prefLabel "lakeside-lab" .
+
+<urn:synthetic-patient-explorer:patient/rule/name-birth-date> a mdm:MatchRule ;
+    skos:prefLabel "name-birth-date" .
+
+<urn:synthetic-patient-explorer:patient/rule/normalised-key> a mdm:MatchRule ;
+    skos:prefLabel "normalised-key" .
+
+<urn:synthetic-patient-explorer:patient/rule/agreement> a mdm:SurvivorshipRule ;
+    skos:prefLabel "agreement" .
+
+<urn:synthetic-patient-explorer:patient/record/BFP-000417> a mdm:SourceRecord ;
+    mdm:businessKey "999887375" ;
+    mdm:fromSource <urn:synthetic-patient-explorer:patient/source/birchwood> ;
+    mdm:resolvesTo <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> .
+
+<urn:synthetic-patient-explorer:patient/record/LDL-PT-5521> a mdm:SourceRecord ;
+    mdm:fromSource <urn:synthetic-patient-explorer:patient/source/lakeside-lab> ;
+    mdm:resolvesTo <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> .
+
+<urn:synthetic-patient-explorer:patient/view/current> a mdm:View ;
+    skos:prefLabel "current" .
+
+<urn:synthetic-patient-explorer:patient/record/CRPC-MRN-7730215> a mdm:SourceRecord ;
+    mdm:businessKey "999-88-7375" ;
+    mdm:fromSource <urn:synthetic-patient-explorer:patient/source/cedar-row> ;
+    mdm:resolvesTo <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> .
+
+<urn:synthetic-patient-explorer:patient/record/HGH-00583921> a mdm:SourceRecord ;
+    mdm:businessKey "999-88-7375" ;
+    mdm:fromSource <urn:synthetic-patient-explorer:patient/source/harbourview> ;
+    mdm:resolvesTo <urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> .
+
+<urn:synthetic-patient-explorer:patient/entity/ent-16a1d19286cdfd2a> a mdm:Entity .
+

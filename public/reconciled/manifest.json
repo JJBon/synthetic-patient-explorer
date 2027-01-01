@@ -1,0 +1,128 @@
+{
+ "app": "Synthetic Patient Explorer",
+ "attribution": "Contains data from the Synthea Coherent Data Set, Copyright 2021 The MITRE Corporation, used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed: one patient, split across four fictional providers with their own record ids and formatting, a few deliberate overlaps and demographic conflicts; see ATTRIBUTION.md.",
+ "concilium": {
+  "package": "concilium",
+  "version": "0.2.0a1",
+  "view": "current"
+ },
+ "counts": {
+  "encounter": {
+   "entities": 308,
+   "entities_held_by_two_or_more_records": 3,
+   "open_candidates": 3,
+   "open_conflicts": 0,
+   "records": 311,
+   "records_by_provider": {
+    "birchwood": 41,
+    "cedar-row": 263,
+    "harbourview": 7
+   },
+   "unresolved_references": 0,
+   "values_by_rule": {
+    "agreement": 2928
+   },
+   "values_by_status": {
+    "settled": 2928
+   }
+  },
+  "patient": {
+   "entities": 1,
+   "entities_held_by_two_or_more_records": 1,
+   "open_candidates": 0,
+   "open_conflicts": 2,
+   "records": 4,
+   "records_by_provider": {
+    "birchwood": 1,
+    "cedar-row": 1,
+    "harbourview": 1,
+    "lakeside-lab": 1
+   },
+   "unresolved_references": 0,
+   "values_by_rule": {
+    "agreement": 6,
+    "most_sources": 1,
+    "none": 2
+   },
+   "values_by_status": {
+    "conflict": 2,
+    "settled": 7
+   }
+  },
+  "result": {
+   "entities": 826,
+   "entities_held_by_two_or_more_records": 37,
+   "open_candidates": 0,
+   "open_conflicts": 0,
+   "records": 863,
+   "records_by_provider": {
+    "cedar-row": 274,
+    "harbourview": 45,
+    "lakeside-lab": 544
+   },
+   "unresolved_references": 0,
+   "values_by_rule": {
+    "agreement": 6371
+   },
+   "values_by_status": {
+    "settled": 6371
+   }
+  }
+ },
+ "decisions_applied": 0,
+ "files_sha256": {
+  "encounters.json": "256652c2d62dceadf247d7411d3fb67c9f4de2a31ab0691a1b1f7e536b669fa5",
+  "lineage/encounter.ttl": "bec2bf5895e7a6cffe709b866a7443d38e9bfa9840e6abffd631aaecf2492392",
+  "lineage/patient.ttl": "07e28c93af3833333fb4b5913df83f3c4a2bc545c24f10007782d73580a7e8b1",
+  "lineage/result.ttl": "9b10b2f6a3d936ff3ba24595b5d05bbb68f90044f976680488b62a2740aa16bf",
+  "patient.json": "13961b72c3555f1973a4b00371f785a84162981fe6bf99b6026727adc1fcdbde",
+  "providers.json": "7cc77206ad263580dbf63204bdd6353a28766083b3dce4576fe84005e640e03b",
+  "queue.json": "e11e53c6467339576949fc51ff656aa2affd4e1ad0d9daa070705fe1d782c342",
+  "results.json": "0c361c7f3c7ce777ed6e0b076e6cbbfed214ea6f96cf576f1639af3fc77fecdd",
+  "sources.json": "3506e029931bdd326491eac6402768566b477cc687011c0cddf012b92d8d1be1"
+ },
+ "generated_at": "2026-12-30T09:00:00Z",
+ "generated_at_note": "pinned for reproducibility: SOURCE_DATE_EPOCH, or the newest provider export time",
+ "inputs_sha256": {
+  "birchwood.json": "fa174fb5a601a98396ce8a3f969c0650378df638e926490fa63c9291c7e83a21",
+  "cedar-row.json": "d7c8d53b9d824e9c819050fc1fddb6939c70cf2d93c01908341e38ba49615614",
+  "harbourview.json": "4d4bb39e909b990d7d2854adad5e7fbf6efc3257d372577c234a147d906dc536",
+  "lakeside-lab.json": "6a9bb44c1fcb02e440a7c75c4c3d90efb4c89f131ba9528850376b78b6815034",
+  "reconcile/entities/encounter.entity.toml": "87f7624d4f03397dfe64a619ca1bfb9a111ae224ffe5b1b077125fddc67fd86b",
+  "reconcile/entities/patient.entity.toml": "0ee03ea68365956af22a4a044f636c225eac3b1a10bb1e696fc7f5e3f956368e",
+  "reconcile/entities/result.entity.toml": "b1e67f3f00fb813d0317e161fd9e7df5bde5396639387666d911ae3b3e2cb8b8",
+  "reconcile/vocab/street-words.ttl": "b86bb0fdaffa4f02e553b41b9dc297d5529531eea041167ba4c8379a64b321f7",
+  "reconcile/vocab/us-states.ttl": "6e386763a2a34dea70c46f7bc87cd1d948059dc707ad442e0f016b476b78c87b"
+ },
+ "notice": "Synthetic data, not medical advice. Fictional providers.",
+ "queue": {
+  "by_kind": {
+   "encounter:candidate": 3,
+   "patient:conflict": 2
+  },
+  "items": 5
+ },
+ "rdf": {
+  "encounter": {
+   "shacl_conforms": true,
+   "triples": 26937
+  },
+  "patient": {
+   "shacl_conforms": true,
+   "triples": 210
+  },
+  "result": {
+   "shacl_conforms": true,
+   "triples": 66374
+  }
+ },
+ "source": {
+  "dataset": "Synthea Coherent Data Set",
+  "doi": "https://doi.org/10.3390/electronics11081199",
+  "licence": "CC-BY-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "patient": "68c6bb41-0ce1-0e78-929d-cfe07f65db03",
+  "publisher": "The MITRE Corporation",
+  "release": "coherent-11-07-2022"
+ }
+}

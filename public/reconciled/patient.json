@@ -1,0 +1,114 @@
+{
+ "patients": [
+  {
+   "entity_id": "ent-16a1d19286cdfd2a",
+   "records": [
+    "BFP-000417",
+    "CRPC-MRN-7730215",
+    "HGH-00583921",
+    "LDL-PT-5521"
+   ],
+   "values": {
+    "address_line": {
+     "claims": [
+      "BFP-000417",
+      "CRPC-MRN-7730215",
+      "HGH-00583921",
+      "LDL-PT-5521"
+     ],
+     "conflict_id": "6668897997617e0b6db8009d7244fd70",
+     "records": [],
+     "rule": null,
+     "status": "conflict",
+     "value": null
+    },
+    "birth_date": {
+     "records": [
+      "BFP-000417",
+      "CRPC-MRN-7730215",
+      "HGH-00583921",
+      "LDL-PT-5521"
+     ],
+     "rule": "agreement",
+     "status": "settled",
+     "value": "1933-06-16"
+    },
+    "city": {
+     "records": [
+      "BFP-000417",
+      "CRPC-MRN-7730215",
+      "HGH-00583921",
+      "LDL-PT-5521"
+     ],
+     "rule": "agreement",
+     "status": "settled",
+     "value": "Saugus"
+    },
+    "gender": {
+     "records": [
+      "BFP-000417",
+      "CRPC-MRN-7730215",
+      "HGH-00583921",
+      "LDL-PT-5521"
+     ],
+     "rule": "agreement",
+     "status": "settled",
+     "value": "female"
+    },
+    "marital_status": {
+     "records": [
+      "CRPC-MRN-7730215",
+      "HGH-00583921"
+     ],
+     "rule": "agreement",
+     "status": "settled",
+     "value": "M"
+    },
+    "name": {
+     "records": [
+      "CRPC-MRN-7730215",
+      "HGH-00583921",
+      "LDL-PT-5521"
+     ],
+     "rule": "most_sources",
+     "status": "settled",
+     "value": "Princess Schmeler"
+    },
+    "phone": {
+     "claims": [
+      "BFP-000417",
+      "CRPC-MRN-7730215",
+      "HGH-00583921",
+      "LDL-PT-5521"
+     ],
+     "conflict_id": "94bfe5d915312f774b5fabc6775be97f",
+     "records": [],
+     "rule": null,
+     "status": "conflict",
+     "value": null
+    },
+    "postal_code": {
+     "records": [
+      "BFP-000417",
+      "CRPC-MRN-7730215",
+      "HGH-00583921"
+     ],
+     "rule": "agreement",
+     "status": "settled",
+     "value": "01906"
+    },
+    "state": {
+     "records": [
+      "BFP-000417",
+      "CRPC-MRN-7730215",
+      "HGH-00583921",
+      "LDL-PT-5521"
+     ],
+     "rule": "agreement",
+     "status": "settled",
+     "value": "MA"
+    }
+   }
+  }
+ ]
+}

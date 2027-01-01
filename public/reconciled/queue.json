@@ -1,0 +1,296 @@
+{
+ "decisions_format": "synthetic-patient-explorer/decisions@1",
+ "items": [
+  {
+   "attribute": "address_line",
+   "claims": [
+    {
+     "record_id": "BFP-000417",
+     "source": "birchwood",
+     "value": "529 SCHMITT QY"
+    },
+    {
+     "record_id": "CRPC-MRN-7730215",
+     "source": "cedar-row",
+     "value": "529 Schmitt Quay"
+    },
+    {
+     "record_id": "HGH-00583921",
+     "source": "harbourview",
+     "value": "27 Quillfeather Ln."
+    },
+    {
+     "record_id": "LDL-PT-5521",
+     "source": "lakeside-lab",
+     "value": "27 quillfeather ln"
+    }
+   ],
+   "entity_id": "ent-16a1d19286cdfd2a",
+   "entity_type": "patient",
+   "item_id": "6668897997617e0b6db8009d7244fd70",
+   "kind": "conflict",
+   "option_groups": [
+    {
+     "claimed_by": [
+      {
+       "record_id": "HGH-00583921",
+       "source": "harbourview"
+      },
+      {
+       "record_id": "LDL-PT-5521",
+       "source": "lakeside-lab"
+      }
+     ],
+     "normal_form": "27 quillfeather lane",
+     "texts": [
+      "27 Quillfeather Ln.",
+      "27 quillfeather ln"
+     ]
+    },
+    {
+     "claimed_by": [
+      {
+       "record_id": "BFP-000417",
+       "source": "birchwood"
+      },
+      {
+       "record_id": "CRPC-MRN-7730215",
+       "source": "cedar-row"
+      }
+     ],
+     "normal_form": "529 schmitt quay",
+     "texts": [
+      "529 SCHMITT QY",
+      "529 Schmitt Quay"
+     ]
+    }
+   ],
+   "options": [
+    {
+     "claimed_by": [
+      {
+       "record_id": "BFP-000417",
+       "source": "birchwood"
+      }
+     ],
+     "label": "claimed by birchwood BFP-000417",
+     "value": "529 SCHMITT QY"
+    },
+    {
+     "claimed_by": [
+      {
+       "record_id": "CRPC-MRN-7730215",
+       "source": "cedar-row"
+      }
+     ],
+     "label": "claimed by cedar-row CRPC-MRN-7730215",
+     "value": "529 Schmitt Quay"
+    },
+    {
+     "claimed_by": [
+      {
+       "record_id": "HGH-00583921",
+       "source": "harbourview"
+      }
+     ],
+     "label": "claimed by harbourview HGH-00583921",
+     "value": "27 Quillfeather Ln."
+    },
+    {
+     "claimed_by": [
+      {
+       "record_id": "LDL-PT-5521",
+       "source": "lakeside-lab"
+      }
+     ],
+     "label": "claimed by lakeside-lab LDL-PT-5521",
+     "value": "27 quillfeather ln"
+    }
+   ],
+   "question": "The sources disagree on the address_line of patient ent-16a1d19286cdfd2a (view current), and no rule settles it. The values, quoted as the sources gave them:\n  - '529 SCHMITT QY': claimed by birchwood BFP-000417\n  - '529 Schmitt Quay': claimed by cedar-row CRPC-MRN-7730215\n  - '27 Quillfeather Ln.': claimed by harbourview HGH-00583921\n  - '27 quillfeather ln': claimed by lakeside-lab LDL-PT-5521\n\nWhich address_line is right? Choose one of the claimed values, or decline to leave it open (if none is right, the fix is a correction in the source)."
+  },
+  {
+   "attribute": "phone",
+   "claims": [
+    {
+     "record_id": "BFP-000417",
+     "source": "birchwood",
+     "value": "(555) 659-6079"
+    },
+    {
+     "record_id": "CRPC-MRN-7730215",
+     "source": "cedar-row",
+     "value": "555.555.0163"
+    },
+    {
+     "record_id": "HGH-00583921",
+     "source": "harbourview",
+     "value": "555-659-6079"
+    },
+    {
+     "record_id": "LDL-PT-5521",
+     "source": "lakeside-lab",
+     "value": "5556596079"
+    }
+   ],
+   "entity_id": "ent-16a1d19286cdfd2a",
+   "entity_type": "patient",
+   "item_id": "94bfe5d915312f774b5fabc6775be97f",
+   "kind": "conflict",
+   "option_groups": [
+    {
+     "claimed_by": [
+      {
+       "record_id": "CRPC-MRN-7730215",
+       "source": "cedar-row"
+      }
+     ],
+     "normal_form": "5555550163",
+     "texts": [
+      "555.555.0163"
+     ]
+    },
+    {
+     "claimed_by": [
+      {
+       "record_id": "BFP-000417",
+       "source": "birchwood"
+      },
+      {
+       "record_id": "HGH-00583921",
+       "source": "harbourview"
+      },
+      {
+       "record_id": "LDL-PT-5521",
+       "source": "lakeside-lab"
+      }
+     ],
+     "normal_form": "5556596079",
+     "texts": [
+      "(555) 659-6079",
+      "555-659-6079",
+      "5556596079"
+     ]
+    }
+   ],
+   "options": [
+    {
+     "claimed_by": [
+      {
+       "record_id": "BFP-000417",
+       "source": "birchwood"
+      }
+     ],
+     "label": "claimed by birchwood BFP-000417",
+     "value": "(555) 659-6079"
+    },
+    {
+     "claimed_by": [
+      {
+       "record_id": "CRPC-MRN-7730215",
+       "source": "cedar-row"
+      }
+     ],
+     "label": "claimed by cedar-row CRPC-MRN-7730215",
+     "value": "555.555.0163"
+    },
+    {
+     "claimed_by": [
+      {
+       "record_id": "HGH-00583921",
+       "source": "harbourview"
+      }
+     ],
+     "label": "claimed by harbourview HGH-00583921",
+     "value": "555-659-6079"
+    },
+    {
+     "claimed_by": [
+      {
+       "record_id": "LDL-PT-5521",
+       "source": "lakeside-lab"
+      }
+     ],
+     "label": "claimed by lakeside-lab LDL-PT-5521",
+     "value": "5556596079"
+    }
+   ],
+   "question": "The sources disagree on the phone of patient ent-16a1d19286cdfd2a (view current), and no rule settles it. The values, quoted as the sources gave them:\n  - '(555) 659-6079': claimed by birchwood BFP-000417\n  - '555.555.0163': claimed by cedar-row CRPC-MRN-7730215\n  - '555-659-6079': claimed by harbourview HGH-00583921\n  - '5556596079': claimed by lakeside-lab LDL-PT-5521\n\nWhich phone is right? Choose one of the claimed values, or decline to leave it open (if none is right, the fix is a correction in the source)."
+  },
+  {
+   "entities": [
+    "ent-24ea81dfe567e06e",
+    "ent-2afc8151a915c64d"
+   ],
+   "entity_type": "encounter",
+   "item_id": "c1fad7d59a60f97074f6b2d6fdc38897",
+   "kind": "candidate",
+   "options": [
+    {
+     "label": "one encounter",
+     "value": "same"
+    },
+    {
+     "label": "two different encounters",
+     "value": "different"
+    }
+   ],
+   "question": "Records BFP-V-0039 (birchwood) and CRPC-ENC-00001 (cedar-row): do they describe the same encounter?\n\nThe two records, with their values quoted as the sources gave them:\n  - BFP-V-0039 (birchwood): start '1987-02-26'; type_code '162673000'; end '1987-02-26'; class 'AMB'; type_display 'General examination of patient (procedure)'; status 'finished'; facility 'Birchwood Family Practice'; clinician 'Dr. Hollis Fenwick'\n  - CRPC-ENC-00001 (cedar-row): start '1987-02-26T23:17:31-05:00'; type_code '162673000'; end '1987-02-26T23:32:31-05:00'; class 'AMB'; type_display 'General examination of patient (procedure)'; status 'finished'; facility 'Birchwood Family Practice'; clinician 'Dr. Hollis Fenwick'\n\nAnswer 'same' (one encounter) or 'different' (two); decline to leave it open.",
+   "records": [
+    "BFP-V-0039",
+    "CRPC-ENC-00001"
+   ],
+   "rule": "same-day-and-type"
+  },
+  {
+   "entities": [
+    "ent-587b8eae3c7453a2",
+    "ent-2289ad85cda88abf"
+   ],
+   "entity_type": "encounter",
+   "item_id": "cecd353391a5f941e8e04b9c03022600",
+   "kind": "candidate",
+   "options": [
+    {
+     "label": "one encounter",
+     "value": "same"
+    },
+    {
+     "label": "two different encounters",
+     "value": "different"
+    }
+   ],
+   "question": "Records BFP-V-0040 (birchwood) and CRPC-ENC-00002 (cedar-row): do they describe the same encounter?\n\nThe two records, with their values quoted as the sources gave them:\n  - BFP-V-0040 (birchwood): start '1988-03-03'; type_code '162673000'; end '1988-03-03'; class 'AMB'; type_display 'General examination of patient (procedure)'; status 'finished'; facility 'Birchwood Family Practice'; clinician 'Dr. Marguerite Alderley'\n  - CRPC-ENC-00002 (cedar-row): start '1988-03-03T23:17:31-05:00'; type_code '162673000'; end '1988-03-03T23:32:31-05:00'; class 'AMB'; type_display 'General examination of patient (procedure)'; status 'finished'; facility 'Birchwood Family Practice'; clinician 'Dr. Marguerite Alderley'\n\nAnswer 'same' (one encounter) or 'different' (two); decline to leave it open.",
+   "records": [
+    "BFP-V-0040",
+    "CRPC-ENC-00002"
+   ],
+   "rule": "same-day-and-type"
+  },
+  {
+   "entities": [
+    "ent-cdd4f842324b1835",
+    "ent-3ae0ca6b16f8afde"
+   ],
+   "entity_type": "encounter",
+   "item_id": "f126eae84d7de781f0a35946dd13bf90",
+   "kind": "candidate",
+   "options": [
+    {
+     "label": "one encounter",
+     "value": "same"
+    },
+    {
+     "label": "two different encounters",
+     "value": "different"
+    }
+   ],
+   "question": "Records BFP-V-0041 (birchwood) and CRPC-ENC-00003 (cedar-row): do they describe the same encounter?\n\nThe two records, with their values quoted as the sources gave them:\n  - BFP-V-0041 (birchwood): start '1989-03-09'; type_code '162673000'; end '1989-03-09'; class 'AMB'; type_display 'General examination of patient (procedure)'; status 'finished'; facility 'Birchwood Family Practice'; clinician 'Dr. Hollis Fenwick'\n  - CRPC-ENC-00003 (cedar-row): start '1989-03-09T23:17:31-05:00'; type_code '162673000'; end '1989-03-09T23:32:31-05:00'; class 'AMB'; type_display 'General examination of patient (procedure)'; status 'finished'; facility 'Birchwood Family Practice'; clinician 'Dr. Hollis Fenwick'\n\nAnswer 'same' (one encounter) or 'different' (two); decline to leave it open.",
+   "records": [
+    "BFP-V-0041",
+    "CRPC-ENC-00003"
+   ],
+   "rule": "same-day-and-type"
+  }
+ ]
+}
