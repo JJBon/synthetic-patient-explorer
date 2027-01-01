@@ -1,0 +1,2183 @@
+{
+ "resourceType": "Bundle",
+ "id": "birchwood-export",
+ "meta": {
+  "tag": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ],
+  "lastUpdated": "2026-11-30T09:00:00Z"
+ },
+ "type": "collection",
+ "timestamp": "2026-11-30T09:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Organization/birchwood",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "birchwood",
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "https://birchwood.example.org"
+     }
+    ],
+    "active": true,
+    "name": "Birchwood Family Practice",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-0114"
+     },
+     {
+      "system": "url",
+      "value": "https://birchwood.example.org"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "14 Orchard Bend Road"
+      ],
+      "city": "Fernhollow",
+      "state": "MA",
+      "country": "US"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Practitioner/birchwood-pr-1",
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "birchwood-pr-1",
+    "name": [
+     {
+      "text": "Dr. Hollis Fenwick"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Practitioner/birchwood-pr-2",
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "birchwood-pr-2",
+    "name": [
+     {
+      "text": "Dr. Marguerite Alderley"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Patient/BFP-000417",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "BFP-000417",
+    "meta": {
+     "tag": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/patient",
+      "value": "BFP-000417"
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "SS"
+        }
+       ]
+      },
+      "system": "http://hl7.org/fhir/sid/us-ssn",
+      "value": "999887375"
+     }
+    ],
+    "name": [
+     {
+      "use": "official",
+      "text": "BECKER, PRINCESS"
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(555) 659-6079",
+      "use": "home"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1933-06-16",
+    "address": [
+     {
+      "use": "home",
+      "line": [
+       "529 SCHMITT QY"
+      ],
+      "city": "SAUGUS",
+      "state": "MA",
+      "postalCode": "01906",
+      "country": "US"
+     }
+    ],
+    "managingOrganization": {
+     "reference": "Organization/birchwood"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0001",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0001",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0001"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1951-08-10",
+     "end": "1951-08-10"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0002",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0002",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0002"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1952-08-15",
+     "end": "1952-08-15"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0003",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0003",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0003"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1953-08-21",
+     "end": "1953-08-21"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0004",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0004",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0004"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1954-08-27",
+     "end": "1954-08-27"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0005",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0005",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0005"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1955-09-02",
+     "end": "1955-09-02"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0006",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0006",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0006"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1956-09-07",
+     "end": "1956-09-07"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0007",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0007",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0007"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1957-09-13",
+     "end": "1957-09-13"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0008",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0008",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0008"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1958-09-19",
+     "end": "1958-09-19"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0009",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0009",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0009"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1959-09-25",
+     "end": "1959-09-25"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0010",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0010",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0010"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "185345009",
+        "display": "Encounter for symptom"
+       }
+      ],
+      "text": "Encounter for symptom"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1960-08-13",
+     "end": "1960-08-13"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ],
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "10509002",
+        "display": "Acute bronchitis (disorder)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0011",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0011",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0011"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "185349003",
+        "display": "Encounter for check up (procedure)"
+       }
+      ],
+      "text": "Encounter for check up (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1960-08-19",
+     "end": "1960-08-19"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0012",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0012",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0012"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "424619006",
+        "display": "Prenatal visit"
+       }
+      ],
+      "text": "Prenatal visit"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1960-09-30",
+     "end": "1960-09-30"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ],
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "72892002",
+        "display": "Normal pregnancy"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0013",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0013",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0013"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1961-10-06",
+     "end": "1961-10-06"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0014",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0014",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0014"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1962-10-12",
+     "end": "1962-10-12"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0015",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0015",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0015"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1963-10-18",
+     "end": "1963-10-18"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0016",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0016",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0016"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1964-10-23",
+     "end": "1964-10-23"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0017",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0017",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0017"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1965-10-29",
+     "end": "1965-10-29"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0018",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0018",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0018"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1966-11-03",
+     "end": "1966-11-03"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0019",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0019",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0019"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1967-11-09",
+     "end": "1967-11-09"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0020",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0020",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0020"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "185349003",
+        "display": "Encounter for check up (procedure)"
+       }
+      ],
+      "text": "Encounter for check up (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1968-03-07",
+     "end": "1968-03-07"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0021",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0021",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0021"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1968-11-14",
+     "end": "1968-11-14"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0022",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0022",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0022"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "424619006",
+        "display": "Prenatal visit"
+       }
+      ],
+      "text": "Prenatal visit"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1969-11-20",
+     "end": "1969-11-20"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ],
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "72892002",
+        "display": "Normal pregnancy"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0023",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0023",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0023"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1970-11-26",
+     "end": "1970-11-26"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0024",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0024",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0024"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1971-12-02",
+     "end": "1971-12-02"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0025",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0025",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0025"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1972-12-07",
+     "end": "1972-12-07"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0026",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0026",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0026"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1973-12-13",
+     "end": "1973-12-13"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0027",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0027",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0027"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1974-12-19",
+     "end": "1974-12-19"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0028",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0028",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0028"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1975-12-25",
+     "end": "1975-12-25"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0029",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0029",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0029"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1976-12-30",
+     "end": "1976-12-30"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0030",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0030",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0030"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1978-01-05",
+     "end": "1978-01-05"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0031",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0031",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0031"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1979-01-11",
+     "end": "1979-01-11"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0032",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0032",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0032"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1980-01-17",
+     "end": "1980-01-17"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0033",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0033",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0033"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1981-01-22",
+     "end": "1981-01-22"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0034",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0034",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0034"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1982-01-28",
+     "end": "1982-01-28"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0035",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0035",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0035"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1983-02-03",
+     "end": "1983-02-03"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0036",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0036",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0036"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1984-02-09",
+     "end": "1984-02-09"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0037",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0037",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0037"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1985-02-14",
+     "end": "1985-02-14"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0038",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0038",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0038"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1986-02-20",
+     "end": "1986-02-20"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0039",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0039",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0039"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1987-02-26",
+     "end": "1987-02-26"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0040",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0040",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0040"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1988-03-03",
+     "end": "1988-03-03"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-2",
+       "display": "Dr. Marguerite Alderley"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://birchwood.example.org/fhir/Encounter/BFP-V-0041",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "BFP-V-0041",
+    "identifier": [
+     {
+      "system": "https://birchwood.example.org/ids/encounter",
+      "value": "BFP-V-0041"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "162673000",
+        "display": "General examination of patient (procedure)"
+       }
+      ],
+      "text": "General examination of patient (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/BFP-000417"
+    },
+    "period": {
+     "start": "1989-03-09",
+     "end": "1989-03-09"
+    },
+    "serviceProvider": {
+     "reference": "Organization/birchwood",
+     "display": "Birchwood Family Practice"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/birchwood-pr-1",
+       "display": "Dr. Hollis Fenwick"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

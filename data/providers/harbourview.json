@@ -1,0 +1,3047 @@
+{
+ "resourceType": "Bundle",
+ "id": "harbourview-export",
+ "meta": {
+  "tag": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ],
+  "lastUpdated": "2026-12-20T09:00:00Z"
+ },
+ "type": "collection",
+ "timestamp": "2026-12-20T09:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Organization/harbourview",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "harbourview",
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "https://harbourview.example.org"
+     }
+    ],
+    "active": true,
+    "name": "Harbourview General Hospital",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-0131"
+     },
+     {
+      "system": "url",
+      "value": "https://harbourview.example.org"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1 Harbourview Drive"
+      ],
+      "city": "Lakemere",
+      "state": "MA",
+      "country": "US"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Practitioner/harbourview-pr-1",
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "harbourview-pr-1",
+    "name": [
+     {
+      "text": "Dr. Oriel Vantreight"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Practitioner/harbourview-pr-2",
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "harbourview-pr-2",
+    "name": [
+     {
+      "text": "Dr. Sunniva Rackham"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Patient/HGH-00583921",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "HGH-00583921",
+    "meta": {
+     "tag": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/patient",
+      "value": "HGH-00583921"
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "SS"
+        }
+       ]
+      },
+      "system": "http://hl7.org/fhir/sid/us-ssn",
+      "value": "999-88-7375"
+     }
+    ],
+    "name": [
+     {
+      "use": "official",
+      "family": "SCHMELER",
+      "given": [
+       "Princess"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-659-6079",
+      "use": "home"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1933-06-16",
+    "address": [
+     {
+      "use": "home",
+      "line": [
+       "27 Quillfeather Ln."
+      ],
+      "city": "Saugus",
+      "state": "MA",
+      "postalCode": "01906",
+      "country": "US"
+     }
+    ],
+    "managingOrganization": {
+     "reference": "Organization/harbourview"
+    },
+    "maritalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+       "code": "M",
+       "display": "M"
+      }
+     ],
+     "text": "M"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Encounter/HGH-ADM-0001",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "HGH-ADM-0001",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/encounter",
+      "value": "HGH-ADM-0001"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "EMER"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "230690007",
+        "display": "Stroke"
+       }
+      ],
+      "text": "Stroke"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "period": {
+     "start": "2012-11-22T23:17:31-05:00",
+     "end": "2012-11-23T00:17:31-05:00"
+    },
+    "serviceProvider": {
+     "reference": "Organization/harbourview",
+     "display": "Harbourview General Hospital"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/harbourview-pr-1",
+       "display": "Dr. Oriel Vantreight"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Encounter/HGH-ADM-0002",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "HGH-ADM-0002",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/encounter",
+      "value": "HGH-ADM-0002"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "EMER"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "50849002",
+        "display": "Emergency room admission (procedure)"
+       }
+      ],
+      "text": "Emergency room admission (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "period": {
+     "start": "2012-12-17T23:17:31-05:00",
+     "end": "2012-12-18T08:41:31-05:00"
+    },
+    "serviceProvider": {
+     "reference": "Organization/harbourview",
+     "display": "Harbourview General Hospital"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/harbourview-pr-2",
+       "display": "Dr. Sunniva Rackham"
+      }
+     }
+    ],
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "22325002",
+        "display": "Abnormal gait (finding)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Encounter/HGH-ADM-0003",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "HGH-ADM-0003",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/encounter",
+      "value": "HGH-ADM-0003"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "IMP"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "305351004",
+        "display": "Admission to intensive care unit (procedure)"
+       }
+      ],
+      "text": "Admission to intensive care unit (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "period": {
+     "start": "2013-12-17T23:34:31-05:00",
+     "end": "2013-12-21T00:06:31-05:00"
+    },
+    "serviceProvider": {
+     "reference": "Organization/harbourview",
+     "display": "Harbourview General Hospital"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/harbourview-pr-1",
+       "display": "Dr. Oriel Vantreight"
+      }
+     }
+    ],
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "88805009",
+        "display": "Chronic congestive heart failure (disorder)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Encounter/HGH-ADM-0004",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "HGH-ADM-0004",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/encounter",
+      "value": "HGH-ADM-0004"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "EMER"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "185347001",
+        "display": "Encounter for Problem"
+       }
+      ],
+      "text": "Encounter for Problem"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "period": {
+     "start": "2013-12-17T23:34:31-05:00",
+     "end": "2013-12-18T00:34:31-05:00"
+    },
+    "serviceProvider": {
+     "reference": "Organization/harbourview",
+     "display": "Harbourview General Hospital"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/harbourview-pr-2",
+       "display": "Dr. Sunniva Rackham"
+      }
+     }
+    ],
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "88805009",
+        "display": "Chronic congestive heart failure (disorder)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Encounter/HGH-ADM-0005",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "HGH-ADM-0005",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/encounter",
+      "value": "HGH-ADM-0005"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "IMP"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "305351004",
+        "display": "Admission to intensive care unit (procedure)"
+       }
+      ],
+      "text": "Admission to intensive care unit (procedure)"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "period": {
+     "start": "2015-04-30T01:06:31-04:00",
+     "end": "2015-05-02T00:50:31-04:00"
+    },
+    "serviceProvider": {
+     "reference": "Organization/harbourview",
+     "display": "Harbourview General Hospital"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/harbourview-pr-1",
+       "display": "Dr. Oriel Vantreight"
+      }
+     }
+    ],
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "88805009",
+        "display": "Chronic congestive heart failure (disorder)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Encounter/HGH-ADM-0006",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "HGH-ADM-0006",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/encounter",
+      "value": "HGH-ADM-0006"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "EMER"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "185347001",
+        "display": "Encounter for Problem"
+       }
+      ],
+      "text": "Encounter for Problem"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "period": {
+     "start": "2015-04-30T01:06:31-04:00",
+     "end": "2015-04-30T02:06:31-04:00"
+    },
+    "serviceProvider": {
+     "reference": "Organization/harbourview",
+     "display": "Harbourview General Hospital"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/harbourview-pr-2",
+       "display": "Dr. Sunniva Rackham"
+      }
+     }
+    ],
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "88805009",
+        "display": "Chronic congestive heart failure (disorder)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Encounter/HGH-ADM-0007",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "HGH-ADM-0007",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/encounter",
+      "value": "HGH-ADM-0007"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "EMER"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "230690007",
+        "display": "Stroke"
+       }
+      ],
+      "text": "Stroke"
+     }
+    ],
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "period": {
+     "start": "2018-02-08T23:17:31-05:00",
+     "end": "2018-02-09T00:17:31-05:00"
+    },
+    "serviceProvider": {
+     "reference": "Organization/harbourview",
+     "display": "Harbourview General Hospital"
+    },
+    "participant": [
+     {
+      "individual": {
+       "reference": "Practitioner/harbourview-pr-1",
+       "display": "Dr. Oriel Vantreight"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00001",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00001",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00001"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2708-6",
+       "display": "Oxygen saturation in Arterial blood"
+      },
+      {
+       "system": "http://loinc.org",
+       "code": "59408-5",
+       "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+      }
+     ],
+     "text": "Oxygen saturation in Arterial blood"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0004"
+    },
+    "effectiveDateTime": "2013-12-17T23:34:31-05:00",
+    "issued": "2013-12-17T23:34:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 86,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00002",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00002",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00002"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29463-7",
+       "display": "Body Weight"
+      }
+     ],
+     "text": "Body Weight"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0004"
+    },
+    "effectiveDateTime": "2013-12-17T23:34:31-05:00",
+    "issued": "2013-12-17T23:34:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 77.4,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00003",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00003",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00003"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10230-1",
+       "display": "Left ventricular Ejection fraction"
+      }
+     ],
+     "text": "Left ventricular Ejection fraction"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-19T23:17:31-05:00",
+    "issued": "2013-12-19T23:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 62.77,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00004",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00004",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00004"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2708-6",
+       "display": "Oxygen saturation in Arterial blood"
+      },
+      {
+       "system": "http://loinc.org",
+       "code": "59408-5",
+       "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+      }
+     ],
+     "text": "Oxygen saturation in Arterial blood"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-19T23:17:31-05:00",
+    "issued": "2013-12-19T23:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 86,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00005",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00005",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00005"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 24.973,
+     "unit": "U/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "U/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00006",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00006",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00006"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1751-7",
+       "display": "Albumin [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Albumin [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.0445,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00007",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00007",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00007"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "17861-6",
+       "display": "Calcium [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Calcium [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 9.85,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00008",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00008",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00008"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "18262-6",
+       "display": "Low Density Lipoprotein Cholesterol"
+      }
+     ],
+     "text": "Low Density Lipoprotein Cholesterol"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 67.55,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00009",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00009",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00009"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "19123-9",
+       "display": "Magnesium [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Magnesium [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.2932,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00010",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00010",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00010"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.454,
+     "unit": "U/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "U/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00011",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00011",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00011"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1975-2",
+       "display": "Bilirubin.total [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Bilirubin.total [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.74923,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00012",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00012",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00012"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2028-9",
+       "display": "Carbon dioxide, total [Moles/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Carbon dioxide, total [Moles/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 22.16,
+     "unit": "mmol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00013",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00013",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00013"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2075-0",
+       "display": "Chloride [Moles/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Chloride [Moles/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 110.23,
+     "unit": "mmol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00014",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00014",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00014"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2085-9",
+       "display": "High Density Lipoprotein Cholesterol"
+      }
+     ],
+     "text": "High Density Lipoprotein Cholesterol"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 74.96,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00015",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00015",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00015"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2093-3",
+       "display": "Total Cholesterol"
+      }
+     ],
+     "text": "Total Cholesterol"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 168.6,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00016",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00016",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00016"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.64,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00017",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00017",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00017"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 110.75,
+     "unit": "ug/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00018",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00018",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00018"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2345-7",
+       "display": "Glucose [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Glucose [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 79.7,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00019",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00019",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00019"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2498-4",
+       "display": "Iron [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Iron [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 138.26,
+     "unit": "ug/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00020",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00020",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00020"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2500-7",
+       "display": "Iron binding capacity [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Iron binding capacity [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 417.05,
+     "unit": "ug/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00021",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00021",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00021"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2502-3",
+       "display": "Iron saturation [Mass Fraction] in Serum or Plasma"
+      }
+     ],
+     "text": "Iron saturation [Mass Fraction] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 17.436,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00022",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00022",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00022"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2571-8",
+       "display": "Triglycerides"
+      }
+     ],
+     "text": "Triglycerides"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 130.4,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00023",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00023",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00023"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2823-3",
+       "display": "Potassium [Moles/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Potassium [Moles/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.69,
+     "unit": "mmol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00024",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00024",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00024"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2885-2",
+       "display": "Protein [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Protein [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8.0303,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00025",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00025",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00025"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29463-7",
+       "display": "Body Weight"
+      }
+     ],
+     "text": "Body Weight"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 77.4,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00026",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00026",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00026"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2951-2",
+       "display": "Sodium [Moles/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Sodium [Moles/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 140.33,
+     "unit": "mmol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00027",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00027",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00027"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3094-0",
+       "display": "Urea nitrogen [Mass/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Urea nitrogen [Mass/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 14.15,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00028",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00028",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00028"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "33762-6",
+       "display": "NT-proBNP"
+      }
+     ],
+     "text": "NT-proBNP"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1128.9,
+     "unit": "pg/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "pg/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00029",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00029",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00029"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "33914-3",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 86.14,
+     "unit": "mL/min",
+     "system": "http://unitsofmeasure.org",
+     "code": "mL/min"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00030",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00030",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00030"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "4544-3",
+       "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      }
+     ],
+     "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 47.085,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00031",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00031",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00031"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "4548-4",
+       "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+      }
+     ],
+     "text": "Hemoglobin A1c/Hemoglobin.total in Blood"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 5.37,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00032",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00032",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00032"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "6690-2",
+       "display": "Leukocytes [#/volume] in Blood by Automated count"
+      }
+     ],
+     "text": "Leukocytes [#/volume] in Blood by Automated count"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.4978,
+     "unit": "10*3/uL",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*3/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00033",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00033",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00033"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "6768-6",
+       "display": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma"
+      }
+     ],
+     "text": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 60.011,
+     "unit": "U/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "U/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00034",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00034",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00034"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 12.253,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00035",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00035",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00035"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "777-3",
+       "display": "Platelets [#/volume] in Blood by Automated count"
+      }
+     ],
+     "text": "Platelets [#/volume] in Blood by Automated count"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 150.78,
+     "unit": "10*3/uL",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*3/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00036",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00036",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00036"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "785-6",
+       "display": "MCH [Entitic mass] by Automated count"
+      }
+     ],
+     "text": "MCH [Entitic mass] by Automated count"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 29.705,
+     "unit": "pg",
+     "system": "http://unitsofmeasure.org",
+     "code": "pg"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00037",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00037",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00037"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "786-4",
+       "display": "MCHC [Mass/volume] by Automated count"
+      }
+     ],
+     "text": "MCHC [Mass/volume] by Automated count"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 35.305,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00038",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00038",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00038"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "787-2",
+       "display": "MCV [Entitic volume] by Automated count"
+      }
+     ],
+     "text": "MCV [Entitic volume] by Automated count"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 80.7,
+     "unit": "fL",
+     "system": "http://unitsofmeasure.org",
+     "code": "fL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00039",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00039",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00039"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "788-0",
+       "display": "Erythrocyte distribution width [Ratio] by Automated count"
+      }
+     ],
+     "text": "Erythrocyte distribution width [Ratio] by Automated count"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 13.323,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00040",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00040",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00040"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "789-8",
+       "display": "Erythrocytes [#/volume] in Blood by Automated count"
+      }
+     ],
+     "text": "Erythrocytes [#/volume] in Blood by Automated count"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.8225,
+     "unit": "10*6/uL",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*6/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00041",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00041",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00041"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "89579-7",
+       "display": "Troponin I.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method"
+      }
+     ],
+     "text": "Troponin I.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0003"
+    },
+    "effectiveDateTime": "2013-12-20T11:17:31-05:00",
+    "issued": "2013-12-20T11:17:31.237-05:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.031799,
+     "unit": "pg/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "pg/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00042",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00042",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00042"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2708-6",
+       "display": "Oxygen saturation in Arterial blood"
+      },
+      {
+       "system": "http://loinc.org",
+       "code": "59408-5",
+       "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+      }
+     ],
+     "text": "Oxygen saturation in Arterial blood"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0006"
+    },
+    "effectiveDateTime": "2015-04-30T01:06:31-04:00",
+    "issued": "2015-04-30T01:06:31.237-04:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 80,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00043",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00043",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00043"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29463-7",
+       "display": "Body Weight"
+      }
+     ],
+     "text": "Body Weight"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0006"
+    },
+    "effectiveDateTime": "2015-04-30T01:06:31-04:00",
+    "issued": "2015-04-30T01:06:31.237-04:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 77.4,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00044",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00044",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00044"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2708-6",
+       "display": "Oxygen saturation in Arterial blood"
+      },
+      {
+       "system": "http://loinc.org",
+       "code": "59408-5",
+       "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+      }
+     ],
+     "text": "Oxygen saturation in Arterial blood"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0005"
+    },
+    "effectiveDateTime": "2015-05-01T00:17:31-04:00",
+    "issued": "2015-05-01T00:17:31.237-04:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 80,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://harbourview.example.org/fhir/Observation/HGH-RES-00045",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "HGH-RES-00045",
+    "identifier": [
+     {
+      "system": "https://harbourview.example.org/ids/result",
+      "value": "HGH-RES-00045"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29463-7",
+       "display": "Body Weight"
+      }
+     ],
+     "text": "Body Weight"
+    },
+    "subject": {
+     "reference": "Patient/HGH-00583921"
+    },
+    "encounter": {
+     "reference": "Encounter/HGH-ADM-0005"
+    },
+    "effectiveDateTime": "2015-05-01T12:17:31-04:00",
+    "issued": "2015-05-01T12:17:31.237-04:00",
+    "performer": [
+     {
+      "reference": "Organization/harbourview",
+      "display": "Harbourview General Hospital"
+     }
+    ],
+    "valueQuantity": {
+     "value": 77.4,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    }
+   }
+  }
+ ]
+}
