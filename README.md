@@ -78,7 +78,27 @@ manifest is pinned (`SOURCE_DATE_EPOCH`, or the newest provider export time).
 ```sh
 npm ci
 npm run dev        # http://localhost:3000
+npm test           # unit and component tests (vitest)
+npm run lint && npm run typecheck && npm run build
 ```
+
+The app reads the JSON in `public/reconciled/` in the browser and has three screens, each with
+the synthetic-data banner and the attribution footer:
+
+- **Patient**: the reconciled demographics, each value with its status (settled, providers
+  disagree, decided by you), the provider records behind it and the rule that chose it. The
+  social security number is never shown.
+- **Timeline**: the visits and results in time order, 50 to a page, filtered by provider and
+  type. Each item lists the providers that hold it and why it is one item. Values are shown as
+  the sources give them, with no interpretation.
+- **Your questions**: the open questions from `queue.json`, conflicts as one choice per group
+  of equal values and possible duplicates side by side. Answers are kept in the browser
+  (localStorage) in the `decisions@1` format and their effect shows on the other screens
+  (`src/lib/apply.ts`). **Export my decisions** downloads them for
+  `reconcile.py --decisions`; **Reset** forgets them.
+
+`src/lib/apply.test.ts` can check the app's view of a set of decisions against Concilium's own
+replay of the same file (see the comment at its top).
 
 ## Licence and attribution
 
