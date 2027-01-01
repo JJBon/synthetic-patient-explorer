@@ -1,0 +1,144 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix sw: <https://synthetic-patient-explorer.example.org/vocab/street-words#> .
+
+# Street words and their common postal abbreviations (general public knowledge, as in the
+# US postal service's list of street suffixes). Preferred label: the spelled-out word;
+# alternative labels: its abbreviations. Used twice: the pipeline writes a provider's address
+# with the abbreviations (pipeline/make_providers.py reads the labels below, one concept per
+# line), and Concilium maps every abbreviation back to the word before comparing addresses
+# (the "street" normaliser in entities/patient.entity.toml).
+
+sw: a skos:ConceptScheme ;
+    skos:prefLabel "street words"@en ;
+    dcterms:license <https://www.apache.org/licenses/LICENSE-2.0> .
+
+sw:alley a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "alley" ; skos:altLabel "aly" .
+sw:apartment a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "apartment" ; skos:altLabel "apt" .
+sw:avenue a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "avenue" ; skos:altLabel "ave", "av" .
+sw:bend a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "bend" ; skos:altLabel "bnd" .
+sw:boulevard a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "boulevard" ; skos:altLabel "blvd" .
+sw:bridge a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "bridge" ; skos:altLabel "brg" .
+sw:brook a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "brook" ; skos:altLabel "brk" .
+sw:burg a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "burg" ; skos:altLabel "bg" .
+sw:bypass a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "bypass" ; skos:altLabel "byp" .
+sw:camp a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "camp" ; skos:altLabel "cp" .
+sw:canyon a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "canyon" ; skos:altLabel "cyn" .
+sw:cape a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "cape" ; skos:altLabel "cpe" .
+sw:causeway a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "causeway" ; skos:altLabel "cswy" .
+sw:center a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "center" ; skos:altLabel "ctr" .
+sw:circle a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "circle" ; skos:altLabel "cir" .
+sw:cliff a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "cliff" ; skos:altLabel "clf" .
+sw:club a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "club" ; skos:altLabel "clb" .
+sw:common a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "common" ; skos:altLabel "cmn" .
+sw:corner a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "corner" ; skos:altLabel "cor" .
+sw:course a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "course" ; skos:altLabel "crse" .
+sw:court a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "court" ; skos:altLabel "ct" .
+sw:cove a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "cove" ; skos:altLabel "cv" .
+sw:creek a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "creek" ; skos:altLabel "crk" .
+sw:crescent a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "crescent" ; skos:altLabel "cres" .
+sw:crest a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "crest" ; skos:altLabel "crst" .
+sw:crossing a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "crossing" ; skos:altLabel "xing" .
+sw:crossroad a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "crossroad" ; skos:altLabel "xrd" .
+sw:curve a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "curve" ; skos:altLabel "curv" .
+sw:dale a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "dale" ; skos:altLabel "dl" .
+sw:dam a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "dam" ; skos:altLabel "dm" .
+sw:divide a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "divide" ; skos:altLabel "dv" .
+sw:drive a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "drive" ; skos:altLabel "dr" .
+sw:estate a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "estate" ; skos:altLabel "est" .
+sw:estates a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "estates" ; skos:altLabel "ests" .
+sw:expressway a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "expressway" ; skos:altLabel "expy" .
+sw:extension a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "extension" ; skos:altLabel "ext" .
+sw:falls a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "falls" ; skos:altLabel "fls" .
+sw:ferry a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "ferry" ; skos:altLabel "fry" .
+sw:field a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "field" ; skos:altLabel "fld" .
+sw:fields a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "fields" ; skos:altLabel "flds" .
+sw:flat a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "flat" ; skos:altLabel "flt" .
+sw:ford a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "ford" ; skos:altLabel "frd" .
+sw:forest a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "forest" ; skos:altLabel "frst" .
+sw:forge a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "forge" ; skos:altLabel "frg" .
+sw:fork a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "fork" ; skos:altLabel "frk" .
+sw:fort a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "fort" ; skos:altLabel "ft" .
+sw:freeway a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "freeway" ; skos:altLabel "fwy" .
+sw:garden a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "garden" ; skos:altLabel "gdn" .
+sw:gardens a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "gardens" ; skos:altLabel "gdns" .
+sw:gateway a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "gateway" ; skos:altLabel "gtwy" .
+sw:glen a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "glen" ; skos:altLabel "gln" .
+sw:green a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "green" ; skos:altLabel "grn" .
+sw:grove a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "grove" ; skos:altLabel "grv" .
+sw:harbor a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "harbor" ; skos:altLabel "hbr" .
+sw:haven a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "haven" ; skos:altLabel "hvn" .
+sw:heights a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "heights" ; skos:altLabel "hts" .
+sw:highway a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "highway" ; skos:altLabel "hwy" .
+sw:hill a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "hill" ; skos:altLabel "hl" .
+sw:hills a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "hills" ; skos:altLabel "hls" .
+sw:hollow a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "hollow" ; skos:altLabel "holw" .
+sw:island a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "island" ; skos:altLabel "is" .
+sw:junction a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "junction" ; skos:altLabel "jct" .
+sw:key a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "key" ; skos:altLabel "ky" .
+sw:knoll a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "knoll" ; skos:altLabel "knl" .
+sw:lake a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "lake" ; skos:altLabel "lk" .
+sw:landing a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "landing" ; skos:altLabel "lndg" .
+sw:lane a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "lane" ; skos:altLabel "ln" .
+sw:light a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "light" ; skos:altLabel "lgt" .
+sw:lodge a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "lodge" ; skos:altLabel "ldg" .
+sw:manor a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "manor" ; skos:altLabel "mnr" .
+sw:meadow a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "meadow" ; skos:altLabel "mdw" .
+sw:meadows a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "meadows" ; skos:altLabel "mdws" .
+sw:mill a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "mill" ; skos:altLabel "ml" .
+sw:mills a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "mills" ; skos:altLabel "mls" .
+sw:mission a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "mission" ; skos:altLabel "msn" .
+sw:motorway a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "motorway" ; skos:altLabel "mtwy" .
+sw:mount a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "mount" ; skos:altLabel "mt" .
+sw:mountain a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "mountain" ; skos:altLabel "mtn" .
+sw:neck a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "neck" ; skos:altLabel "nck" .
+sw:orchard a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "orchard" ; skos:altLabel "orch" .
+sw:parkway a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "parkway" ; skos:altLabel "pkwy" .
+sw:pass a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "pass" ; skos:altLabel "pss" .
+sw:pines a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "pines" ; skos:altLabel "pnes" .
+sw:place a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "place" ; skos:altLabel "pl" .
+sw:plain a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "plain" ; skos:altLabel "pln" .
+sw:plaza a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "plaza" ; skos:altLabel "plz" .
+sw:point a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "point" ; skos:altLabel "pt" .
+sw:port a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "port" ; skos:altLabel "prt" .
+sw:prairie a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "prairie" ; skos:altLabel "pr" .
+sw:quay a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "quay" ; skos:altLabel "qy" .
+sw:radial a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "radial" ; skos:altLabel "radl" .
+sw:ranch a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "ranch" ; skos:altLabel "rnch" .
+sw:rapid a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "rapid" ; skos:altLabel "rpd" .
+sw:rapids a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "rapids" ; skos:altLabel "rpds" .
+sw:rest a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "rest" ; skos:altLabel "rst" .
+sw:ridge a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "ridge" ; skos:altLabel "rdg" .
+sw:river a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "river" ; skos:altLabel "riv" .
+sw:road a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "road" ; skos:altLabel "rd" .
+sw:route a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "route" ; skos:altLabel "rte" .
+sw:shoal a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "shoal" ; skos:altLabel "shl" .
+sw:shoals a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "shoals" ; skos:altLabel "shls" .
+sw:shore a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "shore" ; skos:altLabel "shr" .
+sw:shores a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "shores" ; skos:altLabel "shrs" .
+sw:spring a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "spring" ; skos:altLabel "spg" .
+sw:springs a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "springs" ; skos:altLabel "spgs" .
+sw:square a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "square" ; skos:altLabel "sq" .
+sw:station a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "station" ; skos:altLabel "sta" .
+sw:stream a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "stream" ; skos:altLabel "strm" .
+sw:street a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "street" ; skos:altLabel "st", "str" .
+sw:suite a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "suite" ; skos:altLabel "ste" .
+sw:summit a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "summit" ; skos:altLabel "smt" .
+sw:terrace a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "terrace" ; skos:altLabel "ter" .
+sw:trace a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "trace" ; skos:altLabel "trce" .
+sw:track a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "track" ; skos:altLabel "trak" .
+sw:trail a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "trail" ; skos:altLabel "trl" .
+sw:tunnel a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "tunnel" ; skos:altLabel "tunl" .
+sw:turnpike a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "turnpike" ; skos:altLabel "tpke" .
+sw:union a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "union" ; skos:altLabel "un" .
+sw:unit a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "unit" ; skos:altLabel "unt" .
+sw:valley a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "valley" ; skos:altLabel "vly" .
+sw:viaduct a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "viaduct" ; skos:altLabel "via" .
+sw:view a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "view" ; skos:altLabel "vw" .
+sw:village a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "village" ; skos:altLabel "vlg" .
+sw:ville a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "ville" ; skos:altLabel "vl" .
+sw:vista a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "vista" ; skos:altLabel "vis" .
+sw:walk a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "walk" ; skos:altLabel "wlk" .
+sw:way a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "way" ; skos:altLabel "wy" .
+sw:well a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "well" ; skos:altLabel "wl" .
+sw:wells a skos:Concept ; skos:inScheme sw: ; skos:prefLabel "wells" ; skos:altLabel "wls" .

@@ -40,3 +40,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 /.amplify/
+
+# python
+__pycache__/
+*.pyc
+/reconcile/.venv/
+/reconcile/build/

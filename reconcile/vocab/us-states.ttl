@@ -1,0 +1,63 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix us: <https://synthetic-patient-explorer.example.org/vocab/us-states#> .
+
+# US states and the District of Columbia: the two-letter postal code is the preferred label,
+# the full name an alternative label (general public knowledge). Concilium maps a state
+# written out to its code before comparing addresses (entities/patient.entity.toml).
+
+us: a skos:ConceptScheme ;
+    skos:prefLabel "US states"@en ;
+    dcterms:license <https://www.apache.org/licenses/LICENSE-2.0> .
+
+us:al a skos:Concept ; skos:inScheme us: ; skos:prefLabel "al" ; skos:altLabel "alabama" .
+us:ak a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ak" ; skos:altLabel "alaska" .
+us:az a skos:Concept ; skos:inScheme us: ; skos:prefLabel "az" ; skos:altLabel "arizona" .
+us:ar a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ar" ; skos:altLabel "arkansas" .
+us:ca a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ca" ; skos:altLabel "california" .
+us:co a skos:Concept ; skos:inScheme us: ; skos:prefLabel "co" ; skos:altLabel "colorado" .
+us:ct a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ct" ; skos:altLabel "connecticut" .
+us:de a skos:Concept ; skos:inScheme us: ; skos:prefLabel "de" ; skos:altLabel "delaware" .
+us:dc a skos:Concept ; skos:inScheme us: ; skos:prefLabel "dc" ; skos:altLabel "district of columbia" .
+us:fl a skos:Concept ; skos:inScheme us: ; skos:prefLabel "fl" ; skos:altLabel "florida" .
+us:ga a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ga" ; skos:altLabel "georgia" .
+us:hi a skos:Concept ; skos:inScheme us: ; skos:prefLabel "hi" ; skos:altLabel "hawaii" .
+us:id a skos:Concept ; skos:inScheme us: ; skos:prefLabel "id" ; skos:altLabel "idaho" .
+us:il a skos:Concept ; skos:inScheme us: ; skos:prefLabel "il" ; skos:altLabel "illinois" .
+us:in a skos:Concept ; skos:inScheme us: ; skos:prefLabel "in" ; skos:altLabel "indiana" .
+us:ia a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ia" ; skos:altLabel "iowa" .
+us:ks a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ks" ; skos:altLabel "kansas" .
+us:ky a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ky" ; skos:altLabel "kentucky" .
+us:la a skos:Concept ; skos:inScheme us: ; skos:prefLabel "la" ; skos:altLabel "louisiana" .
+us:me a skos:Concept ; skos:inScheme us: ; skos:prefLabel "me" ; skos:altLabel "maine" .
+us:md a skos:Concept ; skos:inScheme us: ; skos:prefLabel "md" ; skos:altLabel "maryland" .
+us:ma a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ma" ; skos:altLabel "massachusetts" .
+us:mi a skos:Concept ; skos:inScheme us: ; skos:prefLabel "mi" ; skos:altLabel "michigan" .
+us:mn a skos:Concept ; skos:inScheme us: ; skos:prefLabel "mn" ; skos:altLabel "minnesota" .
+us:ms a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ms" ; skos:altLabel "mississippi" .
+us:mo a skos:Concept ; skos:inScheme us: ; skos:prefLabel "mo" ; skos:altLabel "missouri" .
+us:mt a skos:Concept ; skos:inScheme us: ; skos:prefLabel "mt" ; skos:altLabel "montana" .
+us:ne a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ne" ; skos:altLabel "nebraska" .
+us:nv a skos:Concept ; skos:inScheme us: ; skos:prefLabel "nv" ; skos:altLabel "nevada" .
+us:nh a skos:Concept ; skos:inScheme us: ; skos:prefLabel "nh" ; skos:altLabel "new hampshire" .
+us:nj a skos:Concept ; skos:inScheme us: ; skos:prefLabel "nj" ; skos:altLabel "new jersey" .
+us:nm a skos:Concept ; skos:inScheme us: ; skos:prefLabel "nm" ; skos:altLabel "new mexico" .
+us:ny a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ny" ; skos:altLabel "new york" .
+us:nc a skos:Concept ; skos:inScheme us: ; skos:prefLabel "nc" ; skos:altLabel "north carolina" .
+us:nd a skos:Concept ; skos:inScheme us: ; skos:prefLabel "nd" ; skos:altLabel "north dakota" .
+us:oh a skos:Concept ; skos:inScheme us: ; skos:prefLabel "oh" ; skos:altLabel "ohio" .
+us:ok a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ok" ; skos:altLabel "oklahoma" .
+us:or a skos:Concept ; skos:inScheme us: ; skos:prefLabel "or" ; skos:altLabel "oregon" .
+us:pa a skos:Concept ; skos:inScheme us: ; skos:prefLabel "pa" ; skos:altLabel "pennsylvania" .
+us:ri a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ri" ; skos:altLabel "rhode island" .
+us:sc a skos:Concept ; skos:inScheme us: ; skos:prefLabel "sc" ; skos:altLabel "south carolina" .
+us:sd a skos:Concept ; skos:inScheme us: ; skos:prefLabel "sd" ; skos:altLabel "south dakota" .
+us:tn a skos:Concept ; skos:inScheme us: ; skos:prefLabel "tn" ; skos:altLabel "tennessee" .
+us:tx a skos:Concept ; skos:inScheme us: ; skos:prefLabel "tx" ; skos:altLabel "texas" .
+us:ut a skos:Concept ; skos:inScheme us: ; skos:prefLabel "ut" ; skos:altLabel "utah" .
+us:vt a skos:Concept ; skos:inScheme us: ; skos:prefLabel "vt" ; skos:altLabel "vermont" .
+us:va a skos:Concept ; skos:inScheme us: ; skos:prefLabel "va" ; skos:altLabel "virginia" .
+us:wa a skos:Concept ; skos:inScheme us: ; skos:prefLabel "wa" ; skos:altLabel "washington" .
+us:wv a skos:Concept ; skos:inScheme us: ; skos:prefLabel "wv" ; skos:altLabel "west virginia" .
+us:wi a skos:Concept ; skos:inScheme us: ; skos:prefLabel "wi" ; skos:altLabel "wisconsin" .
+us:wy a skos:Concept ; skos:inScheme us: ; skos:prefLabel "wy" ; skos:altLabel "wyoming" .

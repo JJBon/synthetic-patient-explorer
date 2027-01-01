@@ -1,0 +1,120 @@
+# The four fictional providers that hold parts of one synthetic patient's record.
+#
+# Everything here is invented for the demo: names, towns, streets, phone numbers (NANP area
+# code 555, which is not assigned), domains (under example.org, reserved by RFC 2606) and
+# clinicians. None of it describes a real organisation or person.
+#
+# `pipeline/make_providers.py` reads this file. Which provider holds which part of the record
+# is decided on structure only (the encounter's class, its year, the result's category); see
+# [split] below. Each provider writes the patient's details in its own way (`style`):
+# formatting only, except for the structural conflicts listed in [conflicts].
+
+export_note = "Fictional provider export for the Synthetic Patient Explorer. Synthetic data, not medical advice."
+
+[[provider]]
+slug = "birchwood"
+name = "Birchwood Family Practice"
+kind = "family practice (paper charts keyed into a legacy system)"
+town = "Fernhollow"
+state = "MA"
+street = "14 Orchard Bend Road"
+phone = "555-555-0114"
+domain = "birchwood.example.org"
+exported_at = "2026-11-30T09:00:00Z"
+clinicians = ["Dr. Hollis Fenwick", "Dr. Marguerite Alderley"]
+ids = { patient = "BFP-000417", encounter = "BFP-V-{n:04d}", result = "BFP-L-{n:04d}" }
+# Name as "FAMILY, GIVEN" text in capitals, with the family name the patient had then (the
+# source record's own earlier name entry); address in capitals with postal abbreviations;
+# social security number as digits only; no marital status; visit and result dates without
+# a time of day (paper charts).
+style = { name = "family_comma_given_upper", name_use = "maiden", address = "upper_abbrev", state = "code", phone = "paren", ssn = "digits", marital = "missing", time = "date_only" }
+
+[[provider]]
+slug = "cedar-row"
+name = "Cedar Row Primary Care"
+kind = "primary care practice"
+town = "Quarrington"
+state = "MA"
+street = "220 Cedar Row"
+phone = "555-555-0122"
+domain = "cedar-row.example.org"
+exported_at = "2026-12-30T09:00:00Z"
+clinicians = ["Dr. Priya Lanthorne", "Dr. Emeric Soulsby"]
+ids = { patient = "CRPC-MRN-7730215", encounter = "CRPC-ENC-{n:05d}", result = "CRPC-OBS-{n:05d}" }
+# Structured name, as written in the source; address with the street words spelled out;
+# phone with dots; full times with their offset.
+style = { name = "structured", name_use = "official", address = "spelled_out", state = "code", phone = "dots", ssn = "dashes", marital = "coded", time = "full" }
+
+[[provider]]
+slug = "harbourview"
+name = "Harbourview General Hospital"
+kind = "hospital (emergency and inpatient)"
+town = "Lakemere"
+state = "MA"
+street = "1 Harbourview Drive"
+phone = "555-555-0131"
+domain = "harbourview.example.org"
+exported_at = "2026-12-20T09:00:00Z"
+clinicians = ["Dr. Oriel Vantreight", "Dr. Sunniva Rackham"]
+ids = { patient = "HGH-00583921", encounter = "HGH-ADM-{n:04d}", result = "HGH-RES-{n:05d}" }
+# Structured name with the family name in capitals; address with abbreviations ending in a
+# full stop; full times with their offset.
+style = { name = "family_upper", name_use = "official", address = "abbrev_dot", state = "code", phone = "dashes", ssn = "dashes", marital = "coded", time = "full" }
+
+[[provider]]
+slug = "lakeside-lab"
+name = "Lakeside Diagnostics Laboratory"
+kind = "reference laboratory"
+town = "Lakemere"
+state = "Massachusetts"
+street = "88 Tern Quay"
+phone = "555-555-0148"
+domain = "lakeside-lab.example.org"
+exported_at = "2026-12-10T09:00:00Z"
+clinicians = []
+ids = { patient = "LDL-PT-5521", encounter = "", result = "LDL-ACC-{n:06d}" }
+# "Family, Given" text; address in lower case with abbreviations, the state written out and
+# no postal code; phone as digits only; no social security number (Concilium matches it on
+# name and birth date instead); no marital status; full times with their offset.
+style = { name = "family_comma_given", name_use = "official", address = "lower_abbrev", state = "full", postal = "missing", phone = "digits", ssn = "missing", marital = "missing", time = "full" }
+
+# Who holds what. All choices are on structure only: an encounter's class and year, a
+# result's category, and positions in date order. Nothing clinical is read to choose.
+[split]
+# Emergency and inpatient encounters, and the results taken at them, go to the hospital.
+hospital = "harbourview"
+hospital_classes = ["EMER", "IMP"]
+# Ambulatory encounters before this year go to the family practice, the rest to primary care.
+family_practice = "birchwood"
+primary_care = "cedar-row"
+primary_care_from_year = 1990
+# Laboratory results (Observation category "laboratory") go to the laboratory, whoever held
+# the encounter; the laboratory refers to the encounter by the ordering provider's record id.
+laboratory = "lakeside-lab"
+# Left out: observations with no value (nothing to show) and waveform data (valueSampledData).
+
+# Deliberate overlaps: the same visit or result held by two providers.
+[overlaps]
+# Primary care keeps a copy of the first N emergency visits (discharge summaries it was sent),
+# written in its own format: the same start time and type, so Concilium merges them.
+hospital_visits_copied_to_primary_care = 3
+# Primary care keeps a copy of the family practice's last N visits (records transferred when
+# the patient changed practice), with the full start time where the family practice wrote the
+# date only: the keys differ, so Concilium asks a person whether they are the same visit
+# (possible duplicates).
+family_practice_visits_copied_to_primary_care = 3
+# The hospital keeps its own copy of the laboratory results of its first N visits (in date
+# order) that have laboratory results: the same result at the laboratory and the hospital.
+lab_results_of_hospital_visits_also_at_hospital = 1
+
+# Structural conflicts on the patient's demographic details, for the person to resolve.
+# The other values are invented (fictional street and 555 number); who holds them is fixed.
+# (The family practice also holds the source record's earlier family name, style.name_use
+# above: a disagreement Concilium settles by trust-weighted majority, not a question.)
+[conflicts]
+# These providers hold another street address for the patient (same town).
+other_address_line = "27 Quillfeather Lane"
+other_address_at = ["harbourview", "lakeside-lab"]
+# This provider holds another phone number.
+other_phone = "555-555-0163"
+other_phone_at = ["cedar-row"]
